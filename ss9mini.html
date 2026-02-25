@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let orders = ["Đon hang A", "Đơn hàng B", "Đơn hng C", "Đơn hàng D", "Đơn hàng E"];
+
+       let revenues = [1500, 2800, 1200, -500, 3200];
+
+       revenues.forEach(element => {
+        if (element < 0) {
+            console.log("true", element);
+        } else {
+            console.log("false", element);
+        }
+       })
+
+
+
+       let netProfit = revenues.map(element => element - element * 0.1);
+       console.log("Net Profit:", netProfit);
+    </script>
+</body>
+</html>
